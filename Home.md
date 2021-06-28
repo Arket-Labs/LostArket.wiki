@@ -15,7 +15,7 @@
     > Agent pid 59566
     $ ssh-add ~/.ssh/id_rsa
 ```
-5. Add SSH key to git
+5. Add SSH key to GitHub account security settings
 6. Download [atom.io](https://atom.io) or editor of your choice
 7. Fork git [repo](https://github.com/Arket-Labs/LostArket)
 8. Install python3 in WSL
