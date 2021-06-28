@@ -3,7 +3,7 @@
 ## Getting Started (with WSL)
 1. Enable Hyper-V in Windows Features
 2. Install WSL following this [guide](https://docs.microsoft.com/en-us/windows/wsl/install-win10#simplified-installation-for-windows-insiders)
-3. Download and install Ubuntu 20.04 from Microsoft Store
+3. Download and install Ubuntu (latest) from Microsoft Store
 
 ## Next Steps
 4. Generate SSH key for git following this [guide](https://ubuntu.com/tutorials/ssh-keygen-on-windows#3-key-generation-with-ubuntu-on-wsl)
