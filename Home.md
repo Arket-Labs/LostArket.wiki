@@ -27,7 +27,7 @@ $ sudo apt install python3 python3-pip ipython3
 # How to run LostArket
 1. Set up test discord server 
 1. Get discord bot token and invite bot to Discord server (see [guide](https://www.writebots.com/discord-bot-token/))
-1. Add discord bot token to Ubuntu development environment variables
+1. Add discord bot token to Ubuntu development environment variables (do not include curly braces)
     ```
     $ export DISCORD_BOT_TOKEN={Here goes your bot token}
     ```
