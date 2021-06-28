@@ -7,6 +7,14 @@
 
 ## Next Steps
 4. Generate SSH key for git following this [guide](https://ubuntu.com/tutorials/ssh-keygen-on-windows#3-key-generation-with-ubuntu-on-wsl)
+5. Start `ssh-agent` and add SSH key
+```
+    # start the ssh-agent in the background
+    $ eval "$(ssh-agent -s)"
+    
+    > Agent pid 59566
+    $ ssh-add ~/.ssh/id_rsa
+```
 5. Add SSH key to git
 6. Download [atom.io](https://atom.io) or editor of your choice
 7. Fork git [repo](https://github.com/Arket-Labs/LostArket)
